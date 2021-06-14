@@ -45,7 +45,7 @@ This project uses nuxt content, you can read about it [here](https://content.nux
 
 You can also set up [forestry](https://forestry.io) to never open code and use a cool editor. I'll add instructions to use that later.
 
-## Other Deployment Options
+### Other Deployment Options
 
 My own website [karngyan.com](https://karngyan.com) is actually deployed on AWS in an S3 bucket, with Cloudfront. But that comes with a few caveats to configure and maintain.
 Anyways the gulpfile.js to deploy to AWS is committed with the project if you feel like you want to check it out.
