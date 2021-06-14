@@ -2,7 +2,7 @@ Welcome to the [karngyan.com](https://karngyan.com) wiki!
 
 ## Instructions to make it your own
 
-## Recommended way [more like easiest and quickest way]
+### Recommended way [more like easiest and quickest way]
 
 1. Fork the project.
 2. Clone your copy.
