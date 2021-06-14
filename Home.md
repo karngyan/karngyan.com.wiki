@@ -1,1 +1,1 @@
-Welcome to the karngyan.com wiki!
+Welcome to the [karngyan.com](https://karngyan.com) wiki!
